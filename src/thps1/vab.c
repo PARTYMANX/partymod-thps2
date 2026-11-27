@@ -1,5 +1,6 @@
 #include <patch.h>
 
+#include <sfx.h>
 #include <thps1/vab.h>
 
 struct vab_bank vab_ware = {

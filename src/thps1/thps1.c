@@ -5,6 +5,7 @@
 #include <string.h>
 
 #include <log.h>
+#include <sfx.h>
 
 #include <thps1/level.h>
 #include <thps1/gap.h>
